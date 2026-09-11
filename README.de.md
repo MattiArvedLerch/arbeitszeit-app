@@ -7,6 +7,28 @@ Feierabend (inkl. Pause), Live-Verdienst-Counter, ein Protokoll aller
 vergangenen Arbeitstage und Export als CSV, XML oder Excel. Die Oberfläche
 gibt es auf Deutsch und Englisch, dazu drei Themes (Hell, Dunkel, Platine).
 
+## Inhalt
+
+- [Screenshots](#screenshots)
+- [Sicherheit / Datenschutz](#sicherheit--datenschutz)
+- [Lokal mit Docker starten](#lokal-mit-docker-starten)
+- [Deployment auf dem Raspberry Pi](#deployment-auf-dem-raspberry-pi)
+  - [Update nach Änderungen](#update-nach-änderungen)
+  - [Backups](#backups)
+- [Nutzung](#nutzung)
+- [Lizenz](#lizenz)
+
+## Screenshots
+
+![Dashboard mit laufendem Arbeitstag](docs/screenshots/dashboard-dark.png)
+*Dashboard mit laufendem Arbeitstag: Countdown, Fortschrittsbalken mit Prozent-Bubble, Verdienst-Counter, Gleitzeitkonto und Protokoll.*
+
+![Login-Bildschirm](docs/screenshots/login-dark.png)
+*Login-/Registrierungs-Bildschirm.*
+
+![Protokoll-Tabelle mit Export-Optionen](docs/screenshots/log-table-dark.png)
+*Protokoll vergangener Arbeitstage mit CSV-/XML-/Excel-Export.*
+
 ## Sicherheit / Datenschutz
 
 - Passwörter werden nur als bcrypt-Hash gespeichert, nie im Klartext.

@@ -8,6 +8,28 @@ earnings counter, a log of past workdays, and export as CSV, XML or Excel.
 The UI is available in German and English, plus three themes (Light, Dark,
 PCB).
 
+## Contents
+
+- [Screenshots](#screenshots)
+- [Security / privacy](#security--privacy)
+- [Run locally with Docker](#run-locally-with-docker)
+- [Deploying to a Raspberry Pi](#deploying-to-a-raspberry-pi)
+  - [Updating after changes](#updating-after-changes)
+  - [Backups](#backups)
+- [Usage](#usage)
+- [License](#license)
+
+## Screenshots
+
+![Dashboard with a running workday](docs/screenshots/dashboard-dark.png)
+*Dashboard with a running workday: countdown, progress bar with percentage bubble, earnings counter, overtime balance and log.*
+
+![Login screen](docs/screenshots/login-dark.png)
+*Login / registration screen.*
+
+![Log table with export options](docs/screenshots/log-table-dark.png)
+*Log of past workdays with CSV/XML/Excel export.*
+
 ## Security / privacy
 
 - Passwords are stored only as bcrypt hashes, never in plain text.
