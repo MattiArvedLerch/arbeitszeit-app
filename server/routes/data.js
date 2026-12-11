@@ -86,7 +86,8 @@ router.put('/settings', (req, res) => {
 });
 
 router.post('/workday/start', (req, res) => {
-  const startTime = typeof req.body.startTime === 'string' ? req.body.startTime : nowHHMM();
+  const body = req.body || {};
+  const startTime = typeof body.startTime === 'string' ? body.startTime : nowHHMM();
 
   mutate((mutableDb) => startWorkday(mutableDb, req.userId, req.dek, startTime)).then((settings) => {
     res.json(settings);
@@ -111,7 +112,8 @@ router.post('/workday/finish', (req, res) => {
     return res.status(400).json({ error: 'no_active_workday' });
   }
 
-  const endTime = typeof req.body.endTime === 'string' ? req.body.endTime : nowHHMM();
+  const body = req.body || {};
+  const endTime = typeof body.endTime === 'string' ? body.endTime : nowHHMM();
 
   mutate((mutableDb) => finishWorkday(mutableDb, req.userId, req.dek, endTime)).then((savedEntry) => {
     res.json(savedEntry);

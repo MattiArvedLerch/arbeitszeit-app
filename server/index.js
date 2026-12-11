@@ -46,6 +46,8 @@ app.use('/api', dataRoutes);
 
 app.use(express.static(path.join(__dirname, '..', 'public')));
 
-app.listen(PORT, () => {
+app.listen(PORT, (err) => {
+  // Express 5 meldet Startfehler (z.B. Port belegt) an diesen Callback.
+  if (err) throw err;
   console.log(`Arbeitszeit-App laeuft auf Port ${PORT}`);
 });
